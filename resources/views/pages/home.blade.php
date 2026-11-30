@@ -4,126 +4,171 @@
 @section('meta_description', "Established in 2006, R & S Pioneer Pharmacy has been serving the South Bronx community for 20 years. Walk-in vaccines, Dis-Pill blister packing, DMV eye exams, and personal care.")
 
 @section('content')
-<!-- HERO CAROUSEL BANNER SECTION -->
-<div id="hero-carousel-container" class="relative flex flex-col lg:flex-row lg:min-h-[620px] w-full bg-gradient-to-b from-[#071E3C] via-[#0B2F5C] to-[#07254E] lg:bg-[#00175D] text-white overflow-hidden">
+<!-- HERO BACKGROUND CAROUSEL SECTION (Clean Navy Left + Seamless Rotating Hero Background Right) -->
+<div id="hero-carousel-container" class="relative flex flex-col lg:flex-row lg:min-h-[500px] w-full bg-[#071E3C] text-white overflow-hidden">
 
-    <!-- Desktop Carousel Background Slides (>= lg) -->
-    <div class="hidden lg:block absolute inset-0 w-full h-full overflow-hidden pointer-events-none z-0">
-        <!-- Slide 1: Storefront with Yankee Stadium -->
-        <div class="hero-slide-desktop absolute inset-0 w-full h-full bg-cover bg-no-repeat transition-opacity duration-1000 ease-in-out opacity-100"
-             style="background-image: linear-gradient(to right, rgba(11, 47, 92, 0.52) 0%, rgba(11, 47, 92, 0.25) 50%, rgba(7, 30, 60, 0.10) 100%), url('{{ asset('images/home-hero-slide-1.jpg') }}'); background-position: right center;">
+    <!-- Desktop Seamless Right-Side Rotating Background Images (>= lg) -->
+    <div class="hidden lg:block absolute inset-y-0 right-0 w-[52%] xl:w-[54%] h-full overflow-hidden pointer-events-none z-0">
+        <!-- Slide 1: Head Pharmacist Kunal Shah -->
+        <div class="hero-slide-desktop absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out opacity-100">
+            <img src="{{ asset('images/kunal-shah.jpg') }}"
+                 alt="Kunal Shah, Pharm.D., Head Pharmacist at R & S Pioneer Pharmacy"
+                 class="w-full h-full object-cover object-top"
+                 loading="eager"
+                 fetchpriority="high">
+            <div class="absolute inset-0 bg-gradient-to-r from-[#071E3C] via-[#071E3C]/65 via-25% to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#071E3C]/70 via-transparent to-[#071E3C]/20"></div>
         </div>
-        
-        <!-- Slide 2: Yankee Stadium Landmark -->
-        <div class="hero-slide-desktop absolute inset-0 w-full h-full bg-cover bg-no-repeat transition-opacity duration-1000 ease-in-out opacity-0"
-             style="background-image: linear-gradient(to right, rgba(11, 47, 92, 0.40) 0%, rgba(11, 47, 92, 0.15) 45%, rgba(7, 30, 60, 0.05) 100%), url('{{ asset('images/home-hero-slide-2.jpg') }}'); background-position: right center;">
+
+        <!-- Slide 2: Highbridge, South Bronx Storefront -->
+        <div class="hero-slide-desktop absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out opacity-0">
+            <img src="{{ asset('images/home-hero-bg.jpg') }}"
+                 alt="R & S Pioneer Pharmacy Storefront in Highbridge, South Bronx"
+                 class="w-full h-full object-cover object-center"
+                 loading="lazy">
+            <div class="absolute inset-0 bg-gradient-to-r from-[#071E3C] via-[#071E3C]/65 via-25% to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#071E3C]/70 via-transparent to-[#071E3C]/20"></div>
         </div>
-        
-        <!-- Slide 3: Pharmacy Interior / Community Healthcare -->
-        <div class="hero-slide-desktop absolute inset-0 w-full h-full bg-cover bg-no-repeat transition-opacity duration-1000 ease-in-out opacity-0"
-             style="background-image: linear-gradient(to right, rgba(11, 47, 92, 0.52) 0%, rgba(11, 47, 92, 0.25) 50%, rgba(7, 30, 60, 0.10) 100%), url('{{ asset('images/home-hero-slide-3.jpg') }}'); background-position: center right;">
+
+        <!-- Slide 3: Pharmacy Staff Behind the Counter -->
+        <div class="hero-slide-desktop absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out opacity-0">
+            <img src="{{ asset('images/hero-bg.jpg') }}"
+                 alt="R & S Pioneer Pharmacy Staff Helping Patients"
+                 class="w-full h-full object-cover object-center"
+                 loading="lazy">
+            <div class="absolute inset-0 bg-gradient-to-r from-[#071E3C] via-[#071E3C]/65 via-25% to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#071E3C]/70 via-transparent to-[#071E3C]/20"></div>
+        </div>
+
+        <!-- Slide 4: Smaller Yankee Stadium Landmark (Bottom-Anchored Crisp Arches + Exact-Color Sky Top) -->
+        <div class="hero-slide-desktop absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out opacity-0"
+             style="background: linear-gradient(to bottom, #04326B 0%, #004A9B 45%, #0055AA 100%);">
+            <!-- Sharp Yankee Stadium Anchored Flush to Bottom (Zero Bottom Smudge) -->
+            <div class="relative w-full h-full flex items-end justify-end">
+                <div class="relative w-full aspect-[1024/371] overflow-hidden"
+                     style="-webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 10%, black 100%); mask-image: linear-gradient(to bottom, transparent 0%, black 10%, black 100%);">
+                    <img src="{{ asset('images/home-hero-slide-2.jpg') }}"
+                         alt="Yankee Stadium Near R & S Pioneer Pharmacy in the Bronx"
+                         class="w-full h-full object-cover object-center"
+                         loading="lazy">
+                </div>
+            </div>
+            <!-- Seamless Left Navy Feather & Subtle Bottom Scrim -->
+            <div class="absolute inset-0 bg-gradient-to-r from-[#071E3C] via-[#071E3C]/65 via-22% to-transparent to-42%"></div>
+            <div class="absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-[#071E3C]/75 to-transparent"></div>
         </div>
     </div>
 
-    <!-- Mobile & Tablet Unobstructed Hero Banner Visual Carousel (< lg) -->
-    <div id="hero-mobile-carousel" class="lg:hidden relative w-full aspect-[16/10] sm:aspect-[2/1] md:aspect-[2.35/1] bg-[#00175D] overflow-hidden shrink-0 select-none">
-        <!-- Slide 1 -->
+    <!-- Mobile & Tablet Hero Background Visual (< lg) -->
+    <div id="hero-mobile-carousel" class="lg:hidden relative w-full aspect-[16/9] sm:aspect-[2/1] bg-[#071E3C] overflow-hidden shrink-0 select-none">
+        <!-- Slide 1: Head Pharmacist Kunal Shah -->
         <div class="hero-slide-mobile absolute inset-0 w-full h-full transition-opacity duration-700 ease-in-out opacity-100">
-            <img src="{{ asset('images/home-hero-slide-1.jpg') }}"
-                 alt="R & S Pioneer Pharmacy Storefront with Yankee Stadium"
-                 class="w-full h-full object-cover object-right"
+            <img src="{{ asset('images/kunal-shah.jpg') }}"
+                 alt="Kunal Shah, Pharm.D., Head Pharmacist at R & S Pioneer Pharmacy"
+                 class="w-full h-full object-cover object-[center_20%]"
                  loading="eager"
                  fetchpriority="high">
         </div>
-        <!-- Slide 2 -->
+
+        <!-- Slide 2: Highbridge, South Bronx Storefront -->
         <div class="hero-slide-mobile absolute inset-0 w-full h-full transition-opacity duration-700 ease-in-out opacity-0 pointer-events-none">
-            <img src="{{ asset('images/home-hero-slide-2.jpg') }}"
-                 alt="Yankee Stadium Landmark Near R & S Pioneer Pharmacy"
-                 class="w-full h-full object-cover object-right"
-                 loading="lazy">
-        </div>
-        <!-- Slide 3 -->
-        <div class="hero-slide-mobile absolute inset-0 w-full h-full transition-opacity duration-700 ease-in-out opacity-0 pointer-events-none">
-            <img src="{{ asset('images/home-hero-slide-3.jpg') }}"
-                 alt="R & S Pioneer Pharmacy South Bronx Community Healthcare"
+            <img src="{{ asset('images/home-hero-bg.jpg') }}"
+                 alt="R & S Pioneer Pharmacy Storefront in Highbridge, South Bronx"
                  class="w-full h-full object-cover object-center"
                  loading="lazy">
         </div>
-        <div class="pointer-events-none absolute inset-x-0 bottom-0 h-8 sm:h-10 bg-gradient-to-t from-[#071E3C] via-[#071E3C]/30 to-transparent z-10"></div>
+
+        <!-- Slide 3: Pharmacy Staff -->
+        <div class="hero-slide-mobile absolute inset-0 w-full h-full transition-opacity duration-700 ease-in-out opacity-0 pointer-events-none">
+            <img src="{{ asset('images/hero-bg.jpg') }}"
+                 alt="R & S Pioneer Pharmacy Staff Helping Patients"
+                 class="w-full h-full object-cover object-center"
+                 loading="lazy">
+        </div>
+
+        <!-- Slide 4: Yankee Stadium -->
+        <div class="hero-slide-mobile absolute inset-0 w-full h-full transition-opacity duration-700 ease-in-out opacity-0 pointer-events-none">
+            <img src="{{ asset('images/home-hero-slide-2.jpg') }}"
+                 alt="Yankee Stadium Near R & S Pioneer Pharmacy in the Bronx"
+                 class="w-full h-full object-cover object-right"
+                 loading="lazy">
+        </div>
+
+        <div class="pointer-events-none absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-[#071E3C] via-[#071E3C]/40 to-transparent z-10"></div>
     </div>
-    
-    <div class="max-w-screen-xl mx-auto px-0 lg:px-10 pt-0 lg:pt-10 lg:mt-auto w-full flex flex-col lg:flex-row items-end justify-between gap-6 xl:gap-10 relative z-10 !pb-0">
-        
-        <!-- BANNER 1 — LEGACY & COMMUNITY TRUST Card -->
-        <section class="w-full lg:max-w-xl xl:max-w-2xl px-4 sm:px-6 md:px-10 pt-4 sm:pt-6 pb-10 sm:pb-14 lg:rounded-t-[2.5rem] lg:bg-gradient-to-b lg:from-[#0B2F5C]/35 lg:via-[#0D3B74]/25 lg:to-[#07254E]/35 lg:p-10 lg:border-t lg:border-l lg:border-r lg:border-white/25 lg:shadow-2xl relative z-10 lg:pb-16">
-            <div class="flex flex-col gap-3.5 sm:gap-5">
-                
-                <!-- Pharmacy Name & Anniversary Badge Row -->
-                <div class="flex flex-wrap items-center gap-2 sm:gap-3">
-                    <!-- Anniversary Badge: 20 YEARS | EST. 2006 -->
-                    <div class="inline-flex items-center gap-2 bg-[#C1272D] px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wider text-white shadow-md">
-                        <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
-                        <span>20 YEARS | EST. 2006</span>
-                    </div>
 
-                    <!-- Pharmacy Name: R & S PIONEER PHARMACY -->
-                    <span class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-[11px] sm:text-xs font-black uppercase tracking-widest text-white shadow-sm">
-                        R &amp; S PIONEER PHARMACY
-                    </span>
+    <!-- Clean Left Hero Content (No Boxed Banner) -->
+    <div class="max-w-screen-xl mx-auto px-4 sm:px-6 md:px-10 pt-4 sm:pt-6 pb-12 sm:pb-14 lg:py-16 w-full flex items-center relative z-10">
+        <section class="w-full lg:max-w-lg xl:max-w-xl flex flex-col gap-4 sm:gap-5">
+
+            <!-- Pharmacy Name & Anniversary Badge Row -->
+            <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+                <div class="inline-flex items-center gap-2 bg-[#C1272D] px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wider text-white shadow-md">
+                    <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+                    <span>20 YEARS | EST. 2006</span>
                 </div>
 
-                <!-- Main Headline: Serving Highbridge & the South Bronx for 20 Years. -->
-                <h1 class="text-3xl sm:text-5xl lg:text-[52px] font-extrabold font-display leading-[1.12] tracking-tight text-white break-words drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]">
-                    Serving Highbridge &amp; the South Bronx for <span class="italic text-amber-300 font-serif">20 Years.</span>
-                </h1>
-
-                <!-- Slogan: We're the pharmacy that cares. -->
-                <div class="flex items-center gap-2.5">
-                    <span class="w-6 h-0.5 bg-[#C1272D] shrink-0"></span>
-                    <p class="text-base sm:text-lg lg:text-xl font-serif italic text-white font-medium drop-shadow-[0_1px_4px_rgba(0,0,0,0.85)]">
-                        "We're the pharmacy that cares."
-                    </p>
-                </div>
-
-                <!-- Community Highlight, Location Statement & Address Card -->
-                <div class="rounded-2xl bg-[#071E3C]/50 backdrop-blur-md border border-white/20 p-3.5 sm:p-4 text-white shadow-lg space-y-2">
-                    <!-- Community Highlight -->
-                    <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-300">
-                        <svg class="w-4 h-4 shrink-0 text-[#C1272D] fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
-                        <span class="tracking-wide">Proudly serving the Boogie Down Bronx.</span>
-                    </div>
-
-                    <!-- Location Statement & Address -->
-                    <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2.5 text-xs text-white/90">
-                        <div class="flex items-center gap-1.5 font-medium">
-                            <svg class="w-3.5 h-3.5 shrink-0 text-white/70" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-                            <span>In the heart of the Bronx, near Yankee Stadium.</span>
-                        </div>
-                        <span class="hidden sm:inline text-white/40">•</span>
-                        <a href="https://maps.google.com/?q=1018+Ogden+Ave,+Bronx,+NY+10452" target="_blank" rel="noopener noreferrer" class="font-semibold text-white hover:text-amber-300 underline decoration-white/40 underline-offset-2 transition-colors flex items-center gap-1">
-                            <span>1018 Ogden Ave, Highbridge / South Bronx</span>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- CTA Buttons: CALL NOW | TRANSFER RX | (718) 538-8183 -->
-                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
-                    <a href="tel:7185388183" class="inline-flex items-center justify-center gap-2 bg-[#C1272D] hover:bg-[#a51d22] text-white px-7 py-3.5 rounded-full font-bold text-sm shadow-xl hover:shadow-2xl hover:scale-105 transition-all cursor-pointer">
-                        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
-                        <span class="tracking-wide uppercase">CALL NOW</span>
-                    </a>
-                    <a href="{{ route('transfer') }}" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-[#0B2F5C] px-7 py-3.5 rounded-full font-bold text-sm shadow-md hover:scale-105 transition-all">
-                        <span class="tracking-wide uppercase">TRANSFER RX</span>
-                        <svg class="w-4 h-4 text-[#C1272D] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-                    </a>
-                    <a href="tel:7185388183" class="inline-flex items-center justify-center gap-1.5 text-white hover:text-amber-300 font-extrabold text-sm sm:text-base tracking-wide transition py-1.5 sm:py-0 sm:ml-2">
-                        <span>(718) 538-8183</span>
-                    </a>
-                </div>
-
+                <span class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-[11px] sm:text-xs font-black uppercase tracking-widest text-white">
+                    R &amp; S PIONEER PHARMACY
+                </span>
             </div>
-        </section>
 
+            <!-- Main Headline -->
+            <h1 class="text-3xl sm:text-5xl lg:text-[50px] font-extrabold font-display leading-[1.12] tracking-tight text-white break-words">
+                Serving Highbridge &amp; the South Bronx for <span class="italic text-amber-300 font-serif">20 Years.</span>
+            </h1>
+
+            <!-- Slogan -->
+            <div class="flex items-center gap-2.5">
+                <span class="w-6 h-0.5 bg-[#C1272D] shrink-0"></span>
+                <p class="text-base sm:text-lg lg:text-xl font-serif italic text-white/95 font-medium">
+                    "We're the pharmacy that cares."
+                </p>
+            </div>
+
+            <!-- Clean Location & Address Card -->
+            <div class="rounded-2xl bg-[#071E3C]/85 backdrop-blur-sm border border-white/15 p-3.5 sm:p-4 text-white space-y-2 max-w-xl">
+                <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-300">
+                    <svg class="w-4 h-4 shrink-0 text-[#C1272D] fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    <span class="tracking-wide">Proudly serving the Boogie Down Bronx.</span>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2.5 text-xs text-slate-200">
+                    <div class="flex items-center gap-1.5 font-medium">
+                        <svg class="w-3.5 h-3.5 shrink-0 text-white/70" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        <span>In the heart of the Bronx, near Yankee Stadium.</span>
+                    </div>
+                    <span class="hidden sm:inline text-white/35">&bull;</span>
+                    <a href="https://maps.google.com/?q=1018+Ogden+Ave,+Bronx,+NY+10452" target="_blank" rel="noopener noreferrer" class="font-semibold text-white hover:text-amber-300 underline decoration-white/40 underline-offset-2 transition-colors flex items-center gap-1">
+                        <span>1018 Ogden Ave, Highbridge / South Bronx</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
+                <a href="tel:7185388183" class="inline-flex items-center justify-center gap-2 bg-[#C1272D] hover:bg-[#a51d22] text-white px-7 py-3.5 rounded-full font-bold text-sm shadow-xl hover:shadow-2xl hover:scale-105 transition-all cursor-pointer">
+                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                    <span class="tracking-wide uppercase">CALL NOW</span>
+                </a>
+                <a href="{{ route('transfer') }}" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-[#0B2F5C] px-7 py-3.5 rounded-full font-bold text-sm shadow-md hover:scale-105 transition-all">
+                    <span class="tracking-wide uppercase">TRANSFER RX</span>
+                    <svg class="w-4 h-4 text-[#C1272D] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+                <a href="tel:7185388183" class="inline-flex items-center justify-center gap-1.5 text-white hover:text-amber-300 font-extrabold text-sm sm:text-base tracking-wide transition py-1.5 sm:py-0 sm:ml-2">
+                    <span>(718) 538-8183</span>
+                </a>
+            </div>
+
+        </section>
+    </div>
+
+    <!-- Subtle Background Slide Dots (Desktop Bottom-Right) -->
+    <div class="hidden lg:flex items-center gap-2 absolute bottom-12 right-8 z-20">
+        <button type="button" onclick="window.heroCarouselGoTo(0)" aria-label="Show Head Pharmacist background" class="hero-dot h-2 w-6 rounded-full bg-white transition-all cursor-pointer"></button>
+        <button type="button" onclick="window.heroCarouselGoTo(1)" aria-label="Show Bronx Storefront background" class="hero-dot h-2 w-2 rounded-full bg-white/45 hover:bg-white/75 transition-all cursor-pointer"></button>
+        <button type="button" onclick="window.heroCarouselGoTo(2)" aria-label="Show Pharmacy Staff background" class="hero-dot h-2 w-2 rounded-full bg-white/45 hover:bg-white/75 transition-all cursor-pointer"></button>
+        <button type="button" onclick="window.heroCarouselGoTo(3)" aria-label="Show Yankee Stadium background" class="hero-dot h-2 w-2 rounded-full bg-white/45 hover:bg-white/75 transition-all cursor-pointer"></button>
     </div>
 </div>
 
@@ -643,7 +688,7 @@
             <div class="w-full lg:w-1/2 space-y-6">
                 <!-- Storefront Photo -->
                 <div class="rounded-3xl overflow-hidden shadow-xl border border-slate-200 group">
-                    <img src="{{ asset('images/home-hero-slide-1.jpg') }}" alt="R & S Pioneer Pharmacy 1018 Ogden Ave Storefront" class="w-full h-44 sm:h-56 lg:h-60 object-cover object-right group-hover:scale-105 transition duration-500" loading="lazy">
+                    <img src="{{ asset('images/home-hero-slide-1.jpg') }}" alt="R & S Pioneer Pharmacy 1018 Ogden Ave Storefront" class="w-full h-auto block group-hover:scale-105 transition duration-500" loading="lazy">
                 </div>
 
                 <!-- Store Location Map Card -->
@@ -679,17 +724,32 @@
 <!-- Home Hero Banner Carousel Auto-Scroll Script -->
 <script>
     (function () {
+        const desktopSlides = document.querySelectorAll('.hero-slide-desktop');
+        const mobileSlides = document.querySelectorAll('.hero-slide-mobile');
+        const dots = document.querySelectorAll('#hero-carousel-container .hero-dot');
+        const totalHeroSlides = Math.max(desktopSlides.length, mobileSlides.length);
+        if (!totalHeroSlides) {
+            return;
+        }
+
         let currentHeroSlide = 0;
-        const totalHeroSlides = 3;
         let heroTimer = null;
         const autoPlayInterval = 4000;
 
         function updateSlide(index) {
             currentHeroSlide = (index + totalHeroSlides) % totalHeroSlides;
 
-            // 1. Update Desktop Slides
-            const desktopSlides = document.querySelectorAll('.hero-slide-desktop');
             desktopSlides.forEach((slide, i) => {
+                if (i === currentHeroSlide) {
+                    slide.classList.remove('opacity-0');
+                    slide.classList.add('opacity-100');
+                } else {
+                    slide.classList.remove('opacity-100');
+                    slide.classList.add('opacity-0');
+                }
+            });
+
+            mobileSlides.forEach((slide, i) => {
                 if (i === currentHeroSlide) {
                     slide.classList.remove('opacity-0', 'pointer-events-none');
                     slide.classList.add('opacity-100');
@@ -699,15 +759,13 @@
                 }
             });
 
-            // 2. Update Mobile Slides
-            const mobileSlides = document.querySelectorAll('.hero-slide-mobile');
-            mobileSlides.forEach((slide, i) => {
+            dots.forEach((dot, i) => {
                 if (i === currentHeroSlide) {
-                    slide.classList.remove('opacity-0', 'pointer-events-none');
-                    slide.classList.add('opacity-100');
+                    dot.classList.remove('w-2', 'bg-white/45');
+                    dot.classList.add('w-6', 'bg-white');
                 } else {
-                    slide.classList.remove('opacity-100');
-                    slide.classList.add('opacity-0', 'pointer-events-none');
+                    dot.classList.remove('w-6', 'bg-white');
+                    dot.classList.add('w-2', 'bg-white/45');
                 }
             });
         }
@@ -719,6 +777,11 @@
 
         window.heroCarouselPrev = function () {
             updateSlide(currentHeroSlide - 1);
+            restartTimer();
+        };
+
+        window.heroCarouselGoTo = function (index) {
+            updateSlide(index);
             restartTimer();
         };
 
@@ -740,7 +803,6 @@
             startTimer();
         }
 
-        // Pause only when browser tab is inactive to save resources
         document.addEventListener('visibilitychange', function () {
             if (document.hidden) {
                 stopTimer();
@@ -749,7 +811,6 @@
             }
         });
 
-        // Touch Swipe Support for Mobile
         const mobileContainer = document.getElementById('hero-mobile-carousel');
         if (mobileContainer) {
             let startTouchX = 0;
@@ -773,7 +834,6 @@
             }, { passive: true });
         }
 
-        // Initialize continuous auto-scroll
         startTimer();
     })();
 </script>
