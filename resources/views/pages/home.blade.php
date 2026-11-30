@@ -5,88 +5,44 @@
 
 @section('content')
 <!-- HERO BACKGROUND CAROUSEL SECTION (Clean Navy Left + Seamless Rotating Hero Background Right) -->
-<div id="hero-carousel-container" class="relative flex flex-col lg:flex-row lg:min-h-[500px] w-full bg-[#071E3C] text-white overflow-hidden">
+<div id="hero-carousel-container" class="relative flex flex-col lg:flex-row lg:min-h-[460px] w-full bg-[#071E3C] text-white overflow-hidden">
 
     <!-- Desktop Seamless Right-Side Rotating Background Images (>= lg) -->
-    <div class="hidden lg:block absolute inset-y-0 right-0 w-[52%] xl:w-[54%] h-full overflow-hidden pointer-events-none z-0">
-        <!-- Slide 1: Head Pharmacist Kunal Shah -->
-        <div class="hero-slide-desktop absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out opacity-100">
-            <img src="{{ asset('images/kunal-shah.jpg') }}"
-                 alt="Kunal Shah, Pharm.D., Head Pharmacist at R & S Pioneer Pharmacy"
-                 class="w-full h-full object-cover object-top"
-                 loading="eager"
-                 fetchpriority="high">
-            <div class="absolute inset-0 bg-gradient-to-r from-[#071E3C] via-[#071E3C]/65 via-25% to-transparent"></div>
-            <div class="absolute inset-0 bg-gradient-to-t from-[#071E3C]/70 via-transparent to-[#071E3C]/20"></div>
-        </div>
-
-        <!-- Slide 2: Highbridge, South Bronx Storefront -->
-        <div class="hero-slide-desktop absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out opacity-0">
+    <div class="hidden lg:block absolute inset-0 w-full h-full overflow-hidden pointer-events-none z-0">
+        <!-- Slide 1: Highbridge, South Bronx Storefront -->
+        <div class="hero-slide-desktop absolute inset-y-0 right-0 w-[60%] xl:w-[58%] h-full transition-opacity duration-1000 ease-in-out opacity-100">
             <img src="{{ asset('images/home-hero-bg.jpg') }}"
                  alt="R & S Pioneer Pharmacy Storefront in Highbridge, South Bronx"
                  class="w-full h-full object-cover object-center"
-                 loading="lazy">
-            <div class="absolute inset-0 bg-gradient-to-r from-[#071E3C] via-[#071E3C]/65 via-25% to-transparent"></div>
+                 loading="eager"
+                 fetchpriority="high">
+            <div class="absolute inset-0 bg-gradient-to-r from-[#071E3C] via-[#071E3C]/65 via-14% to-transparent to-28%"></div>
             <div class="absolute inset-0 bg-gradient-to-t from-[#071E3C]/70 via-transparent to-[#071E3C]/20"></div>
         </div>
 
-        <!-- Slide 3: Pharmacy Staff Behind the Counter -->
-        <div class="hero-slide-desktop absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out opacity-0">
-            <img src="{{ asset('images/hero-bg.jpg') }}"
-                 alt="R & S Pioneer Pharmacy Staff Helping Patients"
-                 class="w-full h-full object-cover object-center"
+        <!-- Slide 2: Smaller Yankee Stadium Landmark (Full YANKEE STADIUM Text Clear of Left Content) -->
+        <div class="hero-slide-desktop absolute inset-y-0 right-0 w-[66%] xl:w-[65%] h-full transition-opacity duration-1000 ease-in-out opacity-0">
+            <img src="{{ asset('images/home-hero-slide-2.jpg') }}"
+                 alt="Yankee Stadium Near R & S Pioneer Pharmacy in the Bronx"
+                 class="w-full h-full object-cover object-right"
                  loading="lazy">
-            <div class="absolute inset-0 bg-gradient-to-r from-[#071E3C] via-[#071E3C]/65 via-25% to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-[#071E3C] via-[#071E3C]/55 via-5% to-transparent to-11%"></div>
             <div class="absolute inset-0 bg-gradient-to-t from-[#071E3C]/70 via-transparent to-[#071E3C]/20"></div>
-        </div>
-
-        <!-- Slide 4: Smaller Yankee Stadium Landmark (Bottom-Anchored Crisp Arches + Exact-Color Sky Top) -->
-        <div class="hero-slide-desktop absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out opacity-0"
-             style="background: linear-gradient(to bottom, #04326B 0%, #004A9B 45%, #0055AA 100%);">
-            <!-- Sharp Yankee Stadium Anchored Flush to Bottom (Zero Bottom Smudge) -->
-            <div class="relative w-full h-full flex items-end justify-end">
-                <div class="relative w-full aspect-[1024/371] overflow-hidden"
-                     style="-webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 10%, black 100%); mask-image: linear-gradient(to bottom, transparent 0%, black 10%, black 100%);">
-                    <img src="{{ asset('images/home-hero-slide-2.jpg') }}"
-                         alt="Yankee Stadium Near R & S Pioneer Pharmacy in the Bronx"
-                         class="w-full h-full object-cover object-center"
-                         loading="lazy">
-                </div>
-            </div>
-            <!-- Seamless Left Navy Feather & Subtle Bottom Scrim -->
-            <div class="absolute inset-0 bg-gradient-to-r from-[#071E3C] via-[#071E3C]/65 via-22% to-transparent to-42%"></div>
-            <div class="absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-[#071E3C]/75 to-transparent"></div>
         </div>
     </div>
 
     <!-- Mobile & Tablet Hero Background Visual (< lg) -->
     <div id="hero-mobile-carousel" class="lg:hidden relative w-full aspect-[16/9] sm:aspect-[2/1] bg-[#071E3C] overflow-hidden shrink-0 select-none">
-        <!-- Slide 1: Head Pharmacist Kunal Shah -->
+        <!-- Slide 1: Highbridge, South Bronx Storefront -->
         <div class="hero-slide-mobile absolute inset-0 w-full h-full transition-opacity duration-700 ease-in-out opacity-100">
-            <img src="{{ asset('images/kunal-shah.jpg') }}"
-                 alt="Kunal Shah, Pharm.D., Head Pharmacist at R & S Pioneer Pharmacy"
-                 class="w-full h-full object-cover object-[center_20%]"
+            <img src="{{ asset('images/home-hero-bg.jpg') }}"
+                 alt="R & S Pioneer Pharmacy Storefront in Highbridge, South Bronx"
+                 class="w-full h-full object-cover object-center"
                  loading="eager"
                  fetchpriority="high">
         </div>
 
-        <!-- Slide 2: Highbridge, South Bronx Storefront -->
-        <div class="hero-slide-mobile absolute inset-0 w-full h-full transition-opacity duration-700 ease-in-out opacity-0 pointer-events-none">
-            <img src="{{ asset('images/home-hero-bg.jpg') }}"
-                 alt="R & S Pioneer Pharmacy Storefront in Highbridge, South Bronx"
-                 class="w-full h-full object-cover object-center"
-                 loading="lazy">
-        </div>
-
-        <!-- Slide 3: Pharmacy Staff -->
-        <div class="hero-slide-mobile absolute inset-0 w-full h-full transition-opacity duration-700 ease-in-out opacity-0 pointer-events-none">
-            <img src="{{ asset('images/hero-bg.jpg') }}"
-                 alt="R & S Pioneer Pharmacy Staff Helping Patients"
-                 class="w-full h-full object-cover object-center"
-                 loading="lazy">
-        </div>
-
-        <!-- Slide 4: Yankee Stadium -->
+        <!-- Slide 2: Yankee Stadium -->
         <div class="hero-slide-mobile absolute inset-0 w-full h-full transition-opacity duration-700 ease-in-out opacity-0 pointer-events-none">
             <img src="{{ asset('images/home-hero-slide-2.jpg') }}"
                  alt="Yankee Stadium Near R & S Pioneer Pharmacy in the Bronx"
@@ -98,8 +54,8 @@
     </div>
 
     <!-- Clean Left Hero Content (No Boxed Banner) -->
-    <div class="max-w-screen-xl mx-auto px-4 sm:px-6 md:px-10 pt-4 sm:pt-6 pb-12 sm:pb-14 lg:py-16 w-full flex items-center relative z-10">
-        <section class="w-full lg:max-w-lg xl:max-w-xl flex flex-col gap-4 sm:gap-5">
+    <div class="max-w-screen-xl mx-auto px-4 sm:px-6 md:px-10 pt-4 sm:pt-6 pb-12 sm:pb-14 lg:py-10 lg:pb-14 w-full flex items-center relative z-10">
+        <section class="w-full lg:max-w-[460px] xl:max-w-[500px] flex flex-col gap-3.5 sm:gap-4">
 
             <!-- Pharmacy Name & Anniversary Badge Row -->
             <div class="flex flex-wrap items-center gap-2 sm:gap-3">
@@ -127,7 +83,7 @@
             </div>
 
             <!-- Clean Location & Address Card -->
-            <div class="rounded-2xl bg-[#071E3C]/85 backdrop-blur-sm border border-white/15 p-3.5 sm:p-4 text-white space-y-2 max-w-xl">
+            <div class="rounded-2xl bg-[#071E3C]/35 border border-white/15 p-3.5 sm:p-4 text-white space-y-2 max-w-xl">
                 <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-300">
                     <svg class="w-4 h-4 shrink-0 text-[#C1272D] fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
                     <span class="tracking-wide">Proudly serving the Boogie Down Bronx.</span>
@@ -165,10 +121,8 @@
 
     <!-- Subtle Background Slide Dots (Desktop Bottom-Right) -->
     <div class="hidden lg:flex items-center gap-2 absolute bottom-12 right-8 z-20">
-        <button type="button" onclick="window.heroCarouselGoTo(0)" aria-label="Show Head Pharmacist background" class="hero-dot h-2 w-6 rounded-full bg-white transition-all cursor-pointer"></button>
-        <button type="button" onclick="window.heroCarouselGoTo(1)" aria-label="Show Bronx Storefront background" class="hero-dot h-2 w-2 rounded-full bg-white/45 hover:bg-white/75 transition-all cursor-pointer"></button>
-        <button type="button" onclick="window.heroCarouselGoTo(2)" aria-label="Show Pharmacy Staff background" class="hero-dot h-2 w-2 rounded-full bg-white/45 hover:bg-white/75 transition-all cursor-pointer"></button>
-        <button type="button" onclick="window.heroCarouselGoTo(3)" aria-label="Show Yankee Stadium background" class="hero-dot h-2 w-2 rounded-full bg-white/45 hover:bg-white/75 transition-all cursor-pointer"></button>
+        <button type="button" onclick="window.heroCarouselGoTo(0)" aria-label="Show Bronx Storefront background" class="hero-dot h-2 w-6 rounded-full bg-white transition-all cursor-pointer"></button>
+        <button type="button" onclick="window.heroCarouselGoTo(1)" aria-label="Show Yankee Stadium background" class="hero-dot h-2 w-2 rounded-full bg-white/45 hover:bg-white/75 transition-all cursor-pointer"></button>
     </div>
 </div>
 
