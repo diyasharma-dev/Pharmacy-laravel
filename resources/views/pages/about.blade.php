@@ -207,13 +207,13 @@
                 <!-- Left Column: Visual Photography & Credentials (5 cols) -->
                 <div class="lg:col-span-5 space-y-5">
                     
-                    <!-- Framed Consultation Area Photography -->
+                    <!-- Framed Head Pharmacist Portrait -->
                     <div class="rounded-3xl overflow-hidden shadow-xl border border-slate-200 relative group">
-                        <img src="{{ asset('images/doctor-consultation.jpg') }}" alt="Pharmacist Kunal Shah Consultation Area" class="w-full h-64 sm:h-72 object-cover group-hover:scale-105 transition duration-500">
+                        <img src="{{ asset('images/kunal-shah.jpg') }}" alt="Kunal Shah, Pharm.D., Head Pharmacist & Owner at R & S Pioneer Pharmacy" class="w-full aspect-square object-cover object-top group-hover:scale-105 transition duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-[#071E3C]/90 via-transparent to-transparent flex items-end p-4">
                             <div class="flex items-center gap-2 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-xl shadow text-xs font-bold text-[#0B2F5C]">
                                 <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
-                                <span>Pharmacist Consultation Desk</span>
+                                <span>Kunal Shah, Pharm.D. &bull; Head Pharmacist</span>
                             </div>
                         </div>
                     </div>
