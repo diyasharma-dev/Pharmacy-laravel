@@ -643,7 +643,7 @@
             <div class="w-full lg:w-1/2 space-y-6">
                 <!-- Storefront Photo -->
                 <div class="rounded-3xl overflow-hidden shadow-xl border border-slate-200 group">
-                    <img src="{{ asset('images/storefront.png') }}" alt="R & S Pioneer Pharmacy 1018 Ogden Ave Storefront" class="w-full h-52 sm:h-64 object-cover group-hover:scale-105 transition duration-500">
+                    <img src="{{ asset('images/home-hero-slide-1.jpg') }}" alt="R & S Pioneer Pharmacy 1018 Ogden Ave Storefront" class="w-full h-44 sm:h-56 lg:h-60 object-cover object-right group-hover:scale-105 transition duration-500" loading="lazy">
                 </div>
 
                 <!-- Store Location Map Card -->

@@ -575,6 +575,78 @@
     </div>
 </section>
 
+<!-- Your Neighborhood Superhero Community Spotlight -->
+<section class="py-12 sm:py-16 lg:py-20 bg-white border-t border-slate-100">
+    <div class="max-w-screen-xl mx-auto px-4 sm:px-6 md:px-10">
+        <div class="max-w-5xl mx-auto bg-[#F8FAFC] rounded-3xl sm:rounded-[2.5rem] border border-[#0B2F5C]/10 p-6 sm:p-10 lg:p-12 shadow-[0_20px_50px_-15px_rgba(11,47,92,0.1)]">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+
+                <!-- Left: Community Copy -->
+                <div class="lg:col-span-7 space-y-5">
+                    <div class="inline-flex items-center gap-2 bg-[#E8F0FE] text-[#1A4FA0] px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wider shadow-sm">
+                        <span class="w-2 h-2 rounded-full bg-[#C1272D]"></span>
+                        <span>Community Spirit &bull; Highbridge, Bronx</span>
+                    </div>
+
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold font-display text-[#0B2F5C] leading-tight">
+                        Your Neighborhood Superhero
+                    </h2>
+
+                    <div class="flex items-center gap-2.5">
+                        <span class="w-6 h-0.5 bg-[#C1272D] shrink-0"></span>
+                        <p class="text-sm sm:text-base font-serif italic text-[#0B2F5C] font-medium">
+                            "Always in your corner &mdash; behind the counter and in the community."
+                        </p>
+                    </div>
+
+                    <p class="text-slate-600 leading-relaxed text-xs sm:text-sm lg:text-base">
+                        At <strong>R &amp; S Pioneer Pharmacy</strong>, caring for our South Bronx neighbors goes far beyond filling prescriptions. Whether we're suiting up to bring smiles to neighborhood kids and families or staying open 7 days a week to answer every health question, our team is proud to be a friendly, familiar face you can count on right here on Ogden Ave.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                        <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
+                            <div class="w-8 h-8 rounded-xl bg-red-50 text-[#C1272D] flex items-center justify-center shrink-0">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div>
+                                <strong class="block text-xs font-bold text-[#0B2F5C]">Family &amp; Kid-Friendly</strong>
+                                <span class="text-[11px] text-slate-500">Full in-store toy aisle &amp; warm care</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
+                            <div class="w-8 h-8 rounded-xl bg-[#E8F0FE] text-[#0B2F5C] flex items-center justify-center shrink-0">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </div>
+                            <div>
+                                <strong class="block text-xs font-bold text-[#0B2F5C]">Here 7 Days a Week</strong>
+                                <span class="text-[11px] text-slate-500">1018 Ogden Ave, Bronx NY</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Neighborhood Superhero Photo -->
+                <div class="lg:col-span-5">
+                    <div class="max-w-sm mx-auto lg:max-w-none rounded-3xl overflow-hidden shadow-xl border border-slate-200 relative group">
+                        <img src="{{ asset('images/neighborhood-superhero.jpg') }}"
+                             alt="Your Neighborhood Superhero team at R & S Pioneer Pharmacy in the South Bronx"
+                             class="w-full aspect-[3/4] object-cover object-top group-hover:scale-105 transition duration-500"
+                             loading="lazy">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#071E3C]/90 via-transparent to-transparent flex items-end p-4">
+                            <div class="flex items-center gap-2 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-xl shadow text-xs font-bold text-[#0B2F5C]">
+                                <span class="w-2 h-2 rounded-full bg-[#C1272D] shrink-0"></span>
+                                <span>Your Neighborhood Superhero &bull; Highbridge</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
 <!-- Bottom Full Navy CTA Banner (Goldberger Style) -->
 <div class="flex w-full bg-[#0B2F5C] py-12 sm:py-16 lg:py-24 text-white">
     <div class="max-w-screen-xl mx-auto px-4 sm:px-6 md:px-10 text-center space-y-5 sm:space-y-6">
