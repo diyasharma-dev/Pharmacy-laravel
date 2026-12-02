@@ -84,3 +84,24 @@ img, svg, video, canvas, audio, iframe, embed, object {
         background-repeat: no-repeat;
     }
 }
+
+@keyframes heroKenBurns {
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1.06);
+    }
+}
+
+.hero-kenburns {
+    animation: heroKenBurns 14s ease-in-out infinite alternate;
+    will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-kenburns,
+    .animate-marquee {
+        animation: none;
+    }
+}
