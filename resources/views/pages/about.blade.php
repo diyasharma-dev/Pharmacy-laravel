@@ -337,19 +337,19 @@
             </div>
 
             <!-- Bottom Action & Verification Bar -->
-            <div class="pt-7 border-t border-slate-100 flex flex-col sm:flex-row gap-4 items-stretch sm:items-center justify-between">
+            <div class="pt-7 border-t border-slate-100 flex flex-col lg:flex-row lg:flex-wrap gap-4 items-stretch lg:items-center justify-between">
                 <div class="inline-flex items-center gap-2 text-xs font-semibold text-slate-600 bg-slate-50 px-3.5 py-2 rounded-2xl sm:rounded-full border border-slate-200">
                     <svg class="w-4 h-4 text-emerald-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
                     <span>Doctor of Pharmacy (Pharm.D.) &bull; NYS Certified Birth Control Prescriber &bull; Serving Highbridge Since 2006</span>
                 </div>
-                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
-                    <a href="tel:7185388183" class="rounded-full bg-[#C1272D] hover:bg-[#a51d22] text-white font-bold text-xs sm:text-sm px-6 h-12 inline-flex items-center justify-center gap-2 shadow-md hover:scale-105 transition">
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
+                    <a href="tel:7185388183" class="rounded-full bg-[#C1272D] hover:bg-[#a51d22] text-white font-bold text-xs sm:text-sm px-6 h-12 inline-flex items-center justify-center gap-2 whitespace-nowrap shadow-md hover:scale-105 transition">
                         <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
                         <span>Call Kunal: (718) 538-8183</span>
                     </a>
-                    <a href="{{ route('transfer') }}" class="rounded-full bg-[#0B2F5C] hover:bg-[#071E3C] text-white font-bold text-xs sm:text-sm px-7 h-12 inline-flex items-center justify-center gap-2.5 shadow-md hover:scale-105 transition">
+                    <a href="{{ route('transfer') }}" class="rounded-full bg-[#0B2F5C] hover:bg-[#071E3C] text-white font-bold text-xs sm:text-sm px-7 h-12 inline-flex items-center justify-center gap-2.5 whitespace-nowrap shadow-md hover:scale-105 transition">
                         <span>Transfer to Kunal's Care</span>
-                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                     </a>
                 </div>
             </div>
