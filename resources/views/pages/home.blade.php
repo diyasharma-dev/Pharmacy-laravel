@@ -270,7 +270,7 @@
 
             <!-- Consultation Photo Placement -->
             <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200 group">
-                <img src="{{ asset('images/kunal-shah.jpg') }}" alt="Kunal Shah, Pharm.D., Head Pharmacist at R & S Pioneer Pharmacy" class="w-full h-64 sm:h-80 object-cover object-top group-hover:scale-105 transition duration-500">
+                <img src="{{ asset('images/kunal-shah.jpg') }}" alt="Kunal Shah, Pharm.D., Head Pharmacist at R & S Pioneer Pharmacy" class="w-full aspect-[5/4] object-cover object-top group-hover:scale-105 transition duration-500">
                 <div class="absolute inset-0 bg-gradient-to-t from-[#071E3C]/80 via-transparent to-transparent flex items-end p-4 sm:p-5">
                     <span class="text-xs font-semibold text-white tracking-wide">Pharmacist On Duty &bull; Personalized Consultations</span>
                 </div>
