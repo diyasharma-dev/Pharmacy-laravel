@@ -270,7 +270,7 @@
 
             <!-- Consultation Photo Placement -->
             <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200 group">
-                <img src="{{ asset('images/kunal-shah.jpg') }}" alt="Kunal Shah, Pharm.D., Head Pharmacist at R & S Pioneer Pharmacy" class="w-full aspect-[5/4] object-cover object-top group-hover:scale-105 transition duration-500">
+                <img src="{{ asset('images/kunal-shah.jpg') }}" alt="Kunal Shah, Pharm.D., Head Pharmacist at R & S Pioneer Pharmacy" class="w-full aspect-square object-cover object-top group-hover:scale-105 transition duration-500">
                 <div class="absolute inset-0 bg-gradient-to-t from-[#071E3C]/80 via-transparent to-transparent flex items-end p-4 sm:p-5">
                     <span class="text-xs font-semibold text-white tracking-wide">Pharmacist On Duty &bull; Personalized Consultations</span>
                 </div>
@@ -282,45 +282,47 @@
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
-
-            <!-- Pharmacist Kunal Badge Box -->
-            <div class="p-5 sm:p-6 rounded-2xl bg-[#E8F0FE]/70 border border-[#0B2F5C]/15 shadow-sm space-y-3 mt-1">
-                <div class="flex items-center gap-3">
-                    <img src="{{ asset('images/kunal-shah.jpg') }}" alt="Kunal Shah, Pharm.D." class="w-12 h-12 rounded-full object-cover object-top shrink-0 border-2 border-[#0B2F5C]/20 shadow">
-                    <div>
-                        <h4 class="font-bold text-[#0B2F5C] text-sm">Kunal Shah, Pharm.D.</h4>
-                        <p class="text-xs text-slate-500">St. John's University (Pharm.D. '05) &bull; NYS Certified Birth Control Prescriber</p>
-                    </div>
-                </div>
-                <p class="text-xs text-slate-700 leading-relaxed italic">
-                    "We view our patients as family, not prescription numbers. For over 20 years, we've taken pride in packaging multi-dose blister cards, offering walk-in vaccines, certified birth control prescribing, and answering every health question."
-                </p>
-            </div>
         </div>
 
         <!-- Right Side Container: lg:w-[55%] -->
-        <div class="flex w-full flex-col gap-5 rounded-3xl bg-[#F8FAFC] p-6 sm:p-9 lg:p-11 text-slate-700 lg:w-[55%] shadow-sm border border-[#0B2F5C]/10">
-            <p class="leading-relaxed text-sm sm:text-base">
-                For over 20 years, R &amp; S Pioneer Pharmacy has stood as a beacon of health and wellness in our Highbridge neighborhood. We pride ourselves on offering not just prescriptions, but a full spectrum of personalized services including multi-dose medication adherence packaging (Dis-Pill &amp; Cold Seal Blister Cards), NYS Certified Birth Control prescribing, walk-in vaccinations, DMV vision exams, and expert consultations.
-            </p>
-            <p class="leading-relaxed text-sm sm:text-base">
-                With a commitment to customer care, convenience, and community trust, we work tirelessly to ensure every customer receives the attention they deserve. Whether it’s preparing your monthly blister packs or providing critical health advice, our goal is to be a dependable partner in your healthcare journey.
-            </p>
+        <div class="flex w-full flex-col gap-6 lg:w-[55%]">
+            <div class="flex w-full flex-col gap-5 rounded-3xl bg-[#F8FAFC] p-6 sm:p-9 lg:p-11 text-slate-700 shadow-sm border border-[#0B2F5C]/10">
+                <p class="leading-relaxed text-sm sm:text-base">
+                    For over 20 years, R &amp; S Pioneer Pharmacy has stood as a beacon of health and wellness in our Highbridge neighborhood. We pride ourselves on offering not just prescriptions, but a full spectrum of personalized services including multi-dose medication adherence packaging (Dis-Pill &amp; Cold Seal Blister Cards), NYS Certified Birth Control prescribing, walk-in vaccinations, DMV vision exams, and expert consultations.
+                </p>
+                <p class="leading-relaxed text-sm sm:text-base">
+                    With a commitment to customer care, convenience, and community trust, we work tirelessly to ensure every customer receives the attention they deserve. Whether it’s preparing your monthly blister packs or providing critical health advice, our goal is to be a dependable partner in your healthcare journey.
+                </p>
 
-            <!-- 3 Checkmark Bullet Points -->
-            <div class="space-y-4 pt-3">
-                <div class="flex items-start gap-3.5 sm:gap-4">
-                    <svg class="w-5 h-5 text-[#C1272D] shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-                    <p class="text-xs sm:text-sm"><b>Personalized Care:</b> Tailored healthcare solutions that prioritize each patient's unique medication schedule.</p>
+                <!-- 3 Checkmark Bullet Points -->
+                <div class="space-y-4 pt-3">
+                    <div class="flex items-start gap-3.5 sm:gap-4">
+                        <svg class="w-5 h-5 text-[#C1272D] shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                        <p class="text-xs sm:text-sm"><b>Personalized Care:</b> Tailored healthcare solutions that prioritize each patient's unique medication schedule.</p>
+                    </div>
+                    <div class="flex items-start gap-3.5 sm:gap-4">
+                        <svg class="w-5 h-5 text-[#C1272D] shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                        <p class="text-xs sm:text-sm"><b>Fast &amp; Reliable Service:</b> Quick 10–15 minute prescription refills ready for fast pickup at 1018 Ogden Ave.</p>
+                    </div>
+                    <div class="flex items-start gap-3.5 sm:gap-4">
+                        <svg class="w-5 h-5 text-[#C1272D] shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                        <p class="text-xs sm:text-sm"><b>Comprehensive Offerings:</b> From multi-dose blister packaging (Dis-Pill &amp; Cold Seal) and certified birth control prescribing to walk-in vaccines, DMV vision exams, and our toy aisle.</p>
+                    </div>
                 </div>
-                <div class="flex items-start gap-3.5 sm:gap-4">
-                    <svg class="w-5 h-5 text-[#C1272D] shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-                    <p class="text-xs sm:text-sm"><b>Fast &amp; Reliable Service:</b> Quick 10–15 minute prescription refills ready for fast pickup at 1018 Ogden Ave.</p>
+            </div>
+
+            <!-- Pharmacist Kunal Badge Box -->
+            <div class="p-5 sm:p-6 rounded-3xl bg-[#E8F0FE]/70 border border-[#0B2F5C]/15 shadow-sm space-y-3">
+                <div class="flex items-center gap-3.5">
+                    <img src="{{ asset('images/kunal-shah.jpg') }}" alt="Kunal Shah, Pharm.D." class="w-12 h-12 rounded-full object-cover object-top shrink-0 border-2 border-[#0B2F5C]/20 shadow">
+                    <div>
+                        <h4 class="font-bold text-[#0B2F5C] text-sm sm:text-base">Kunal Shah, Pharm.D.</h4>
+                        <p class="text-xs text-slate-500">St. John's University (Pharm.D. '05) &bull; NYS Certified Birth Control Prescriber</p>
+                    </div>
                 </div>
-                <div class="flex items-start gap-3.5 sm:gap-4">
-                    <svg class="w-5 h-5 text-[#C1272D] shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-                    <p class="text-xs sm:text-sm"><b>Comprehensive Offerings:</b> From multi-dose blister packaging (Dis-Pill &amp; Cold Seal) and certified birth control prescribing to walk-in vaccines, DMV vision exams, and our toy aisle.</p>
-                </div>
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed italic">
+                    "We view our patients as family, not prescription numbers. For over 20 years, we've taken pride in packaging multi-dose blister cards, offering walk-in vaccines, certified birth control prescribing, and answering every health question."
+                </p>
             </div>
         </div>
 
