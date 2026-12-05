@@ -157,13 +157,13 @@
         <div class="text-center max-w-3xl mx-auto space-y-3 mb-10 sm:mb-14">
             <div class="inline-flex items-center gap-2 bg-[#E8F0FE] text-[#1A4FA0] px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wider shadow-sm">
                 <span class="w-2 h-2 rounded-full bg-[#0B2F5C]"></span>
-                <span>Clinical Leadership &bull; Founder Profile</span>
+                <span>Clinical Leadership &bull; Owner &amp; Pharmacist Profile</span>
             </div>
             <h2 class="text-2xl sm:text-4xl lg:text-5xl font-bold font-display text-[#0B2F5C] leading-tight">
                 Meet Your Head Pharmacist
             </h2>
             <p class="text-slate-600 text-xs sm:text-base leading-relaxed">
-                Dedicated to Highbridge and South Bronx patient care for over two decades.
+                Over 26 years of retail and community pharmacy experience &mdash; proudly serving Highbridge and the South Bronx for 20 years.
             </p>
         </div>
 
@@ -178,25 +178,25 @@
                     </div>
                     <div>
                         <div class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#C1272D]">
-                            <span>Head Pharmacist &amp; Owner</span>
+                            <span>Head Pharmacist &amp; Owner &bull; Bronx &amp; Jamaica, NY</span>
                         </div>
                         <h3 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-display text-[#0B2F5C] mt-0.5">
                             Kunal Shah, Pharm.D.
                         </h3>
                         <p class="text-xs sm:text-sm text-slate-500 font-medium mt-0.5 flex items-center gap-1.5">
                             <svg class="w-4 h-4 text-[#1A4FA0] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path></svg>
-                            <span>Doctor of Pharmacy (Pharm.D. '05) &bull; St. John's University</span>
+                            <span>Doctor of Pharmacy (Pharm.D., 2005) &bull; St. John's University</span>
                         </p>
                     </div>
                 </div>
 
-                <!-- 20+ Years Clinical Badge -->
+                <!-- 26+ Years Clinical Badge -->
                 <div class="bg-gradient-to-br from-[#E8F0FE] to-[#d8e6fd] border border-[#0B2F5C]/15 px-5 py-3 rounded-2xl text-center self-start sm:self-auto shrink-0 shadow-sm">
-                    <span class="text-[10px] sm:text-xs font-extrabold text-[#1A4FA0] uppercase tracking-wider block">Community Pharmacy</span>
-                    <span class="text-2xl sm:text-3xl font-black text-[#0B2F5C] font-display block leading-tight">20+ Years</span>
+                    <span class="text-[10px] sm:text-xs font-extrabold text-[#1A4FA0] uppercase tracking-wider block">Pharmacy Practice</span>
+                    <span class="text-2xl sm:text-3xl font-black text-[#0B2F5C] font-display block leading-tight">26+ Years</span>
                     <span class="inline-flex items-center gap-1 text-[10px] text-emerald-700 font-bold mt-0.5">
                         <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-                        Graduated 2005 &bull; Bronx Practice
+                        St. John's '05 &bull; 20 Yrs South Bronx
                     </span>
                 </div>
             </div>
@@ -209,7 +209,7 @@
                     
                     <!-- Framed Head Pharmacist Portrait -->
                     <div class="rounded-3xl overflow-hidden shadow-xl border border-slate-200 relative group">
-                        <img src="{{ asset('images/kunal-shah.jpg') }}" alt="Kunal Shah, Pharm.D., Head Pharmacist & Owner at R & S Pioneer Pharmacy" class="w-full aspect-square object-cover object-top group-hover:scale-105 transition duration-500">
+                        <img src="{{ asset('images/kunal-shah.jpg') }}" alt="Kunal Shah, Pharm.D., Head Pharmacist & Owner at R & S Pioneer Pharmacy" class="w-full aspect-[4/5] object-cover object-top group-hover:scale-105 transition duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-[#071E3C]/90 via-transparent to-transparent flex items-end p-4">
                             <div class="flex items-center gap-2 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-xl shadow text-xs font-bold text-[#0B2F5C]">
                                 <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
@@ -224,47 +224,54 @@
                             <div class="w-6 h-6 rounded-lg bg-[#0B2F5C] text-white flex items-center justify-center shrink-0">
                                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
                             </div>
-                            <span>New York State Licensed Doctor of Pharmacy (Pharm.D.)</span>
-                        </div>
-
-                        <div class="flex items-center gap-3 p-3 rounded-xl bg-[#F8FAFC] border border-slate-100 text-xs font-semibold text-slate-700">
-                            <div class="w-6 h-6 rounded-lg bg-pink-600 text-white flex items-center justify-center shrink-0">
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
-                            </div>
-                            <span class="font-bold text-pink-900">Certified Birth Control Prescribing Pharmacist in NY State</span>
-                        </div>
-
-                        <div class="flex items-center gap-3 p-3 rounded-xl bg-[#F8FAFC] border border-slate-100 text-xs font-semibold text-slate-700">
-                            <div class="w-6 h-6 rounded-lg bg-[#C1272D] text-white flex items-center justify-center shrink-0">
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
-                            </div>
-                            <span>Multi-Dose Adherence Specialist (Dispill &amp; Cold Seal Blister Cards)</span>
+                            <span>Doctor of Pharmacy (Pharm.D.) &bull; St. John's University (2005)</span>
                         </div>
 
                         <div class="flex items-center gap-3 p-3 rounded-xl bg-[#F8FAFC] border border-slate-100 text-xs font-semibold text-slate-700">
                             <div class="w-6 h-6 rounded-lg bg-emerald-600 text-white flex items-center justify-center shrink-0">
                                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
                             </div>
-                            <span>Certified Walk-In Immunizer &bull; Clinical Care (All Ages)</span>
+                            <span>Certified Immunizing Pharmacist &bull; Preventive Care</span>
+                        </div>
+
+                        <div class="flex items-center gap-3 p-3 rounded-xl bg-[#F8FAFC] border border-slate-100 text-xs font-semibold text-slate-700">
+                            <div class="w-6 h-6 rounded-lg bg-pink-600 text-white flex items-center justify-center shrink-0">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                            </div>
+                            <span class="font-bold text-pink-900">Certified Birth Control Pharmacist &bull; Access &amp; Education</span>
+                        </div>
+
+                        <div class="flex items-center gap-3 p-3 rounded-xl bg-[#F8FAFC] border border-slate-100 text-xs font-semibold text-slate-700">
+                            <div class="w-6 h-6 rounded-lg bg-[#C1272D] text-white flex items-center justify-center shrink-0">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                            </div>
+                            <span>NY DMV Vision Registry Provider &bull; DMV Eye Screenings</span>
+                        </div>
+
+                        <div class="flex items-center gap-3 p-3 rounded-xl bg-[#F8FAFC] border border-slate-100 text-xs font-semibold text-slate-700">
+                            <div class="w-6 h-6 rounded-lg bg-amber-600 text-white flex items-center justify-center shrink-0">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                            </div>
+                            <span>Notary Public &bull; Community Notarial Services</span>
                         </div>
 
                         <div class="flex items-center gap-3 p-3 rounded-xl bg-[#F8FAFC] border border-slate-100 text-xs font-semibold text-slate-700">
                             <div class="w-6 h-6 rounded-lg bg-[#1A4FA0] text-white flex items-center justify-center shrink-0">
                                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
                             </div>
-                            <span>Bilingual Care &bull; English &amp; Español</span>
+                            <span>Bilingual Care &bull; English &amp; Espa&ntilde;ol</span>
                         </div>
                     </div>
 
                     <!-- 4 Stat Micro-Cards -->
                     <div class="grid grid-cols-2 gap-2.5 pt-2">
                         <div class="p-3 bg-[#E8F0FE]/60 rounded-2xl text-center border border-[#0B2F5C]/10">
-                            <strong class="block text-lg font-black text-[#0B2F5C] font-display">20+</strong>
-                            <span class="text-[10px] text-slate-600 font-medium">Years in South Bronx</span>
+                            <strong class="block text-lg font-black text-[#0B2F5C] font-display">26+</strong>
+                            <span class="text-[10px] text-slate-600 font-medium">Years Pharmacy Practice</span>
                         </div>
                         <div class="p-3 bg-red-50/70 rounded-2xl text-center border border-red-200/50">
-                            <strong class="block text-lg font-black text-[#C1272D] font-display">10,000+</strong>
-                            <span class="text-[10px] text-slate-600 font-medium">Vaccines Administered</span>
+                            <strong class="block text-lg font-black text-[#C1272D] font-display">20 Years</strong>
+                            <span class="text-[10px] text-slate-600 font-medium">Serving South Bronx</span>
                         </div>
                         <div class="p-3 bg-emerald-50/70 rounded-2xl text-center border border-emerald-200/50">
                             <strong class="block text-lg font-black text-emerald-800 font-display">15 Min</strong>
@@ -279,56 +286,68 @@
                 </div>
 
                 <!-- Right Column: Narrative, Quote, Focus Areas (7 cols) -->
-                <div class="lg:col-span-7 space-y-6 text-slate-700 leading-relaxed text-xs sm:text-sm lg:text-base">
+                <div class="lg:col-span-7 space-y-5 text-slate-700 leading-relaxed text-xs sm:text-sm lg:text-base">
                     
                     <p>
-                        <strong>Kunal Shah, Pharm.D.</strong>, graduated from <strong>St. John's University in 2005 with a Doctor of Pharmacy degree</strong>. With over 20 years of Community Pharmacy experience, Kunal has dedicated his career to delivering compassionate, accessible, and high-standard clinical healthcare across Highbridge and the South Bronx.
+                        <strong>Kunal Shah, Pharm.D.</strong>, is a <strong>Doctor of Pharmacy graduate of St. John's University (2005)</strong> with <strong>over 26 years of experience</strong> in retail and community pharmacy practice. Throughout his career, he has been committed to delivering high-quality pharmaceutical care, promoting preventive healthcare, and building meaningful relationships with patients and the communities he serves.
                     </p>
 
                     <p>
-                        Rather than operating within the impersonal confines of large corporate retail chains, Kunal founded <strong>R &amp; S Pioneer Pharmacy</strong> to practice healthcare the way it was meant to be: personal, patient-centered, and accessible to everyone regardless of background. As a <strong>Certified Birth Control Prescribing Pharmacist in New York State</strong>, Kunal offers direct consultations and writes prescriptions for hormonal contraception on-site, expanding essential healthcare access for neighborhood patients.
+                        Kunal began his professional career at <strong>Walgreens Pharmacy</strong>, where he spent <strong>six years as a Staff Pharmacist</strong>, building a strong foundation in retail pharmacy operations, medication management, prescription dispensing, patient counseling, and collaborative healthcare services&mdash;an experience that shaped his patient-first philosophy and strengthened his passion for community-based healthcare.
+                    </p>
+
+                    <p>
+                        For the <strong>past 20 years</strong>, he has proudly served the South Bronx community through <strong>R &amp; S Pioneer Pharmacy</strong>. As the owner of <strong>R &amp; S Pioneer Pharmacy in the Bronx, NY</strong>, and <strong>Community Pharmacy in Jamaica, NY</strong>, Kunal takes great pride in operating independent neighborhood pharmacies focused on personalized patient care, accessibility, and lasting relationships with patients and healthcare providers.
                     </p>
 
                     <!-- Stylized Modern Quote Callout -->
                     <div class="p-5 sm:p-7 bg-gradient-to-br from-slate-50 via-[#F8FAFC] to-white rounded-2xl sm:rounded-3xl border-l-4 border-[#C1272D] border border-slate-100 shadow-sm relative space-y-3">
                         <svg class="w-8 h-8 text-[#C1272D]/20 absolute top-4 right-4" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
                         <p class="text-slate-800 italic text-xs sm:text-sm lg:text-[15px] leading-relaxed relative z-10">
-                            "A lot of chain pharmacies are closing because they view patients as transaction numbers. Here in the South Bronx, we know the importance of sitting down with our seniors, translating complex medication schedules into plain English and Spanish, packaging their pills into daily blister cards, and making sure they never have to choose between their medicine and their groceries."
+                            "A community pharmacy should be more than a place to fill prescriptions&mdash;it should be a trusted healthcare destination where patients receive individualized attention, reliable guidance, and compassionate support. My professional mission is to combine clinical knowledge, business leadership, and compassionate patient care to make a lasting difference in the health and well-being of the communities I serve."
                         </p>
                         <div class="pt-1 flex items-center gap-2">
                             <span class="w-4 h-0.5 bg-[#C1272D]"></span>
-                            <span class="text-xs text-[#C1272D] font-extrabold tracking-wider uppercase">Kunal Shah, Pharm.D. (Owner &amp; Head Pharmacist)</span>
+                            <span class="text-xs text-[#C1272D] font-extrabold tracking-wider uppercase">Kunal Shah, Pharm.D. &bull; Owner, R &amp; S Pioneer Pharmacy &amp; Community Pharmacy</span>
                         </div>
                     </div>
 
                     <p>
-                        Kunal specializes in medication adherence packaging (including Dispill multi-dose packaging and Cold Seal Blister Card packaging), New York State certified birth control prescribing, geriatric medication therapy management, pediatric care, diabetes support, and comprehensive immunization administration.
+                        Passionate about improving medication adherence, promoting wellness, supporting patients with chronic conditions, and expanding access to essential healthcare services, Kunal continues to evolve alongside modern healthcare while preserving the personal relationships, trust, and neighborhood service&mdash;including Dispill &amp; Cold Seal multi-dose adherence packaging&mdash;that make independent pharmacy so valuable.
                     </p>
 
-                    <!-- 3 Clinical Focus Cards -->
-                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+                    <!-- 4 Credential & Clinical Focus Cards -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                         <div class="p-3.5 bg-white rounded-2xl border border-slate-200/80 shadow-sm space-y-1.5">
-                            <div class="w-7 h-7 rounded-lg bg-red-50 text-[#C1272D] flex items-center justify-center">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                            <div class="w-7 h-7 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
                             </div>
-                            <strong class="block text-xs font-bold text-[#0B2F5C]">Multi-Dose Adherence</strong>
-                            <p class="text-[11px] text-slate-500 leading-normal">Dispill &amp; Cold Seal Blister Card packaging for daily adherence.</p>
+                            <strong class="block text-xs font-bold text-[#0B2F5C]">Certified Immunizing Pharmacist</strong>
+                            <p class="text-[11px] text-slate-500 leading-normal">Providing immunization services and supporting preventive healthcare initiatives.</p>
                         </div>
 
                         <div class="p-3.5 bg-white rounded-2xl border border-slate-200/80 shadow-sm space-y-1.5">
                             <div class="w-7 h-7 rounded-lg bg-pink-50 text-pink-600 flex items-center justify-center">
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
                             </div>
-                            <strong class="block text-xs font-bold text-[#0B2F5C]">Birth Control Prescribing</strong>
-                            <p class="text-[11px] text-slate-500 leading-normal">NYS certified pharmacist prescribing on-site with zero wait.</p>
+                            <strong class="block text-xs font-bold text-[#0B2F5C]">Certified Birth Control Pharmacist</strong>
+                            <p class="text-[11px] text-slate-500 leading-normal">Helping improve access to birth control services and patient education.</p>
                         </div>
 
                         <div class="p-3.5 bg-white rounded-2xl border border-slate-200/80 shadow-sm space-y-1.5">
-                            <div class="w-7 h-7 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                            <div class="w-7 h-7 rounded-lg bg-red-50 text-[#C1272D] flex items-center justify-center">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
                             </div>
-                            <strong class="block text-xs font-bold text-[#0B2F5C]">Walk-In Immunizer</strong>
-                            <p class="text-[11px] text-slate-500 leading-normal">Certified for flu, COVID, RSV, and shingles vaccinations.</p>
+                            <strong class="block text-xs font-bold text-[#0B2F5C]">NY DMV Vision Registry Provider</strong>
+                            <p class="text-[11px] text-slate-500 leading-normal">Offering vision screening services for eligible New York State DMV customers.</p>
+                        </div>
+
+                        <div class="p-3.5 bg-white rounded-2xl border border-slate-200/80 shadow-sm space-y-1.5">
+                            <div class="w-7 h-7 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                            </div>
+                            <strong class="block text-xs font-bold text-[#0B2F5C]">Notary Public &amp; Adherence Care</strong>
+                            <p class="text-[11px] text-slate-500 leading-normal">Community notarial services alongside Dispill &amp; Cold Seal blister packaging.</p>
                         </div>
                     </div>
 
@@ -340,7 +359,7 @@
             <div class="pt-7 border-t border-slate-100 flex flex-col lg:flex-row lg:flex-wrap gap-4 items-stretch lg:items-center justify-between">
                 <div class="inline-flex items-center gap-2 text-xs font-semibold text-slate-600 bg-slate-50 px-3.5 py-2 rounded-2xl sm:rounded-full border border-slate-200">
                     <svg class="w-4 h-4 text-emerald-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
-                    <span>Doctor of Pharmacy (Pharm.D.) &bull; NYS Certified Birth Control Prescriber &bull; Serving Highbridge Since 2006</span>
+                    <span>Pharm.D. (St. John's '05) &bull; 26+ Years Experience &bull; R&amp;S Pioneer (Bronx) &amp; Community Pharmacy (Jamaica)</span>
                 </div>
                 <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
                     <a href="tel:7185388183" class="rounded-full bg-[#C1272D] hover:bg-[#a51d22] text-white font-bold text-xs sm:text-sm px-6 h-12 inline-flex items-center justify-center gap-2 whitespace-nowrap shadow-md hover:scale-105 transition">
@@ -495,7 +514,7 @@
                     </div>
                     <h3 class="text-lg sm:text-xl font-bold text-[#0B2F5C] font-display">Trusted Expertise</h3>
                     <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                        Two decades of continuous clinical pharmacy experience in the Bronx, offering reliable health advice, drug interaction monitoring, and personalized dosage management.
+                        Over 26 years of retail and community pharmacy experience&mdash;including 20 years serving the South Bronx&mdash;offering reliable health advice, drug interaction monitoring, and personalized dosage management.
                     </p>
                 </div>
                 <div class="mt-5 w-full h-1 bg-[#0B2F5C] rounded-full"></div>

@@ -92,8 +92,8 @@
 
                         <!-- Slide 1: Storefront -->
                         <div class="hero-slide absolute inset-0 w-full h-full transition-opacity duration-700 ease-in-out opacity-100" data-label="1018 Ogden Ave Storefront">
-                            <img src="{{ asset('images/home-hero-bg.jpg') }}"
-                                 alt="R & S Pioneer Pharmacy Storefront in Highbridge, South Bronx"
+                            <img src="{{ asset('images/home-hero-storefront-ai.jpg') }}"
+                                 alt="R & S Pioneer Pharmacy Storefront at 1018 Ogden Ave in Highbridge, South Bronx"
                                  class="w-full h-full object-cover object-center saturate-[1.08]"
                                  loading="eager"
                                  fetchpriority="high">
@@ -317,11 +317,11 @@
                     <img src="{{ asset('images/kunal-shah.jpg') }}" alt="Kunal Shah, Pharm.D." class="w-12 h-12 rounded-full object-cover object-top shrink-0 border-2 border-[#0B2F5C]/20 shadow">
                     <div>
                         <h4 class="font-bold text-[#0B2F5C] text-sm sm:text-base">Kunal Shah, Pharm.D.</h4>
-                        <p class="text-xs text-slate-500">St. John's University (Pharm.D. '05) &bull; NYS Certified Birth Control Prescriber</p>
+                        <p class="text-xs text-slate-500">St. John's University (Pharm.D., 2005) &bull; 26+ Years Experience &bull; Bronx &amp; Jamaica, NY</p>
                     </div>
                 </div>
                 <p class="text-xs sm:text-sm text-slate-700 leading-relaxed italic">
-                    "We view our patients as family, not prescription numbers. For over 20 years, we've taken pride in packaging multi-dose blister cards, offering walk-in vaccines, certified birth control prescribing, and answering every health question."
+                    "A community pharmacy should be more than a place to fill prescriptions&mdash;it should be a trusted healthcare destination where patients receive individualized attention, reliable guidance, and compassionate support."
                 </p>
             </div>
         </div>
@@ -672,7 +672,7 @@
             
             <div class="h-full flex flex-col justify-start space-y-2.5 rounded-2xl bg-white p-6 sm:p-7 lg:p-8 shadow-xl hover:-translate-y-1 transition duration-300 border border-black/5">
                 <h4 class="font-bold text-[#0B2F5C] text-lg sm:text-xl">Trusted Expertise</h4>
-                <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">Over two decades of clinical pharmacy experience, offering reliable advice and care.</p>
+                <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">Over 26 years of retail and community pharmacy experience, offering reliable advice and personalized care.</p>
             </div>
 
             <div class="h-full flex flex-col justify-start space-y-2.5 rounded-2xl bg-white p-6 sm:p-7 lg:p-8 shadow-xl hover:-translate-y-1 transition duration-300 border border-black/5">
